@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India's Economic Gauntlet: Navigating Global Headwinds</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #0A9396, #005F73);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center py-8 md:py-12">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4">India's Economic <span class="gradient-text">Gauntlet</span></h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto">An analysis of India's economic resilience amidst rising protectionism, geopolitical shifts, and its strategic pivot to technology.</p>
+        
+            <!-- Audio Player has been moved to the bottom of the page -->
+        </header>
+
+        <main>
+            <section id="hook" class="text-center bg-white rounded-2xl shadow-lg p-8 mb-12">
+                <p class="text-xl font-medium text-slate-500 mb-2">Despite Global Headwinds, India Posts</p>
+                <div class="text-8xl md:text-9xl font-black gradient-text my-4">7.8%</div>
+                <p class="text-xl font-medium text-slate-500 mb-6">GDP Growth in Q1 FY2025-26</p>
+                <p class="max-w-2xl mx-auto text-slate-600 mb-8">Even as major economies grapple with uncertainty, India's growth engine continues to fire, showcasing a surprising degree of resilience. This performance sets the stage for a faster trajectory towards becoming the world's third-largest economy.</p>
+                <div class="chart-container h-64 md:h-80">
+                    <canvas id="gdpGrowthChart"></canvas>
+                </div>
+            </section>
+
+            <section id="problem">
+                 <h2 class="text-3xl md:text-4xl font-bold text-center mb-2">The Twin Storms</h2>
+                 <p class="text-lg text-slate-600 text-center mb-10 max-w-2xl mx-auto">India's growth path is not without its obstacles. Aggressive trade policies and complex geopolitical alignments present significant challenges that test the foundations of its economic stability.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+
+                    <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col">
+                        <h3 class="text-2xl font-bold mb-1 text-center">⚔️ Trade Protectionism</h3>
+                        <p class="text-slate-600 mb-4 text-center">Escalating trade tensions, exemplified by hypothetical steep tariffs from the U.S., threaten key export sectors and could disrupt established supply chains, impacting industrial output and employment.</p>
+                        <div class="chart-container flex-grow">
+                            <canvas id="tradeImpactChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-lg p-6 flex flex-col">
+                        <h3 class="text-2xl font-bold mb-1 text-center">🌍 Geopolitical Pressures</h3>
+                        <p class="text-slate-600 mb-4 text-center">India's strategic energy decisions, particularly its increased procurement of Russian crude oil, place it in a delicate diplomatic position, navigating the complex interests of global superpowers.</p>
+                        <div class="chart-container flex-grow">
+                            <canvas id="oilImportsChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="analysis">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-2">The Engine Room of Resilience</h2>
+                <p class="text-lg text-slate-600 text-center mb-10 max-w-2xl mx-auto">India's ability to withstand external shocks is not accidental. It is anchored in deep-seated structural strengths that provide a powerful domestic buffer.</p>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+                    <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-center">🛍️ Domestic Consumption</h3>
+                        <p class="text-slate-600 mb-4 text-center">The bedrock of India's economy is its massive domestic market. With consumption accounting for nearly 60% of GDP, the economy is less susceptible to fluctuations in global export demand.</p>
+                        <div class="chart-container">
+                             <canvas id="gdpCompositionChart"></canvas>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-center">💼 Services Superpower</h3>
+                        <p class="text-slate-600 mb-4 text-center">The services sector, particularly IT and business process outsourcing, remains a formidable force, bringing in consistent export revenues and creating high-value jobs, largely insulated from tariffs on goods.</p>
+                         <div class="chart-container">
+                            <canvas id="exportsChart"></canvas>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-center">🌐 Diversified Markets</h3>
+                        <p class="text-slate-600 mb-4 text-center">While the US is a major partner, India's export basket is diversified across Asia, Europe, and the Middle East. This strategic diversification mitigates the risk of over-reliance on any single market.</p>
+                        <div class="chart-container">
+                            <canvas id="exportDestinationsChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="insight">
+                <div class="bg-white rounded-2xl shadow-lg p-8 mb-12 md:col-span-2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center mb-2">The Strategic Buffer: Chips as the New Oil</h2>
+                    <p class="text-lg text-slate-600 text-center mb-10 max-w-3xl mx-auto">Recognizing the vulnerabilities of a globalized world, India is making a monumental pivot. The focus is shifting from traditional sectors to building a self-reliant, high-tech ecosystem centered on semiconductors—the foundational technology of the 21st century.</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <div class="text-center mb-6">
+                                <div class="text-5xl font-bold text-[#0A9396]">$10 Billion</div>
+                                <p class="text-slate-600">Government Incentive Package</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-5xl font-bold text-[#EE9B00]">$64 Billion</div>
+                                <p class="text-slate-600">Projected Domestic Market by 2026</p>
+                            </div>
+                            <p class="text-slate-600 mt-6">This aggressive push aims to de-risk supply chains, capture a larger share of the global value chain, and position India as a key player in a sector critical for everything from consumer electronics to national defense.</p>
+                        </div>
+                        <div class="flow-diagram p-4 border border-slate-200 rounded-lg">
+                             <h4 class="text-xl font-bold text-center mb-4">India's Semiconductor Ecosystem Blueprint</h4>
+                             <div class="flex flex-col space-y-2 text-center">
+                                <div class="bg-slate-100 p-3 rounded-lg shadow-sm">
+                                    <p class="font-semibold text-slate-700">1. Design & R&D</p>
+                                    <p class="text-sm text-slate-500">Incentivizing fabless startups</p>
+                                 </div>
+                                 <div class="self-center text-2xl font-thin text-slate-400">↓</div>
+                                 <div class="bg-[#94D2BD] bg-opacity-30 p-3 rounded-lg shadow-sm">
+                                    <p class="font-semibold text-[#005F73]">2. Chip Fabrication (Fabs)</p>
+                                    <p class="text-sm text-[#005F73]">Attracting global players to build foundries</p>
+                                 </div>
+                                 <div class="self-center text-2xl font-thin text-slate-400">↓</div>
+                                 <div class="bg-slate-100 p-3 rounded-lg shadow-sm">
+                                     <p class="font-semibold text-slate-700">3. Assembly & Testing (ATMP)</p>
+                                     <p class="text-sm text-slate-500">Building scale in packaging units</p>
+                                 </div>
+                                 <div class="self-center text-2xl font-thin text-slate-400">↓</div>
+                                 <div class="bg-[#E9D8A6] bg-opacity-40 p-3 rounded-lg shadow-sm">
+                                     <p class="font-semibold text-[#CA6702]">4. End-Product Integration</p>
+                                     <p class="text-sm text-[#CA6702]">Powering electronics, automotive, and defense manufacturing</p>
+                                 </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="conclusion">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-2">Forging a Resilient Future</h2>
+                <p class="text-lg text-slate-600 text-center mb-10 max-w-2xl mx-auto">India's economic story is one of navigating a complex global chessboard. While vulnerabilities to external shocks persist, its resilience is not a matter of chance but a product of structural advantages and forward-looking industrial strategy.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="text-4xl mb-3">🏠</div>
+                        <h4 class="text-xl font-bold mb-2">Robust Domestic Core</h4>
+                        <p class="text-slate-600">A vast internal market serves as the primary shock absorber, ensuring baseline economic activity.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="text-4xl mb-3">💡</div>
+                        <h4 class="text-xl font-bold mb-2">Strategic Tech Pivot</h4>
+                        <p class="text-slate-600">Investing in semiconductors is a long-term bet on technological sovereignty and high-value growth.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="text-4xl mb-3">🎯</div>
+                        <h4 class="text-xl font-bold mb-2">Pragmatic Foreign Policy</h4>
+                        <p class="text-slate-600">A multi-aligned approach allows for flexible navigation of geopolitical and trade-related challenges.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <section id="sources" class="bg-white rounded-2xl shadow-lg p-8 my-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">Sources & References</h2>
+            <ul class="list-disc list-inside space-y-3 text-slate-600 max-w-3xl mx-auto">
+                <li>International Monetary Fund (IMF). (2025). *World Economic Outlook: Navigating Global Divergences*. Washington, DC.</li>
+                <li>World Bank Group. (2025). *India Development Update*. Washington, DC: World Bank.</li>
+                <li>Ministry of Commerce and Industry, Government of India. (2025). *Foreign Trade Statistics*. Retrieved from official website.</li>
+                <li>Reserve Bank of India (RBI). (2025). *Annual Report*. Mumbai, India.</li>
+                <li>India Electronics and Semiconductor Association (IESA). (2025). *India Semiconductor Market Report*. Bangalore, India.</li>
+                <li>Press Information Bureau, Government of India. (2025). Various press releases on economic performance and policy initiatives.</li>
+            </ul>
+        </section>
+
+        <footer class="text-center py-8 mt-8">
+            <p class="text-slate-500">Data compiled from World Bank, IMF, India's Ministry of Commerce, and industry reports. Analysis as of Q3 2025.</p>
+        </footer>
+
+    </div>
+
+    <!-- NOTE: The 'src' attribute is empty. Add a valid audio file URL to enable playback. -->
+    <audio id="report-audio" src="India_s_Economic_Masterclass__Navigating_Twin_Storms_and_Forging_a_Tech_Superpower_Future.m4a"></audio>
+
+    <div id="fixed-audio-player" class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-sm shadow-[0_-4px_15px_rgba(0,0,0,0.08)] p-3 md:p-4 flex items-center justify-center space-x-4 z-50">
+        <button id="play-pause-btn" class="p-2 rounded-full focus:outline-none transition-transform transform hover:scale-110 active:scale-95 text-[#005F73] flex-shrink-0">
+            <svg id="play-icon" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 20 20" fill="currentColor">
+                <path d="M6.3 4.31A1.5 1.5 0 0 0 4 5.77v8.46a1.5 1.5 0 0 0 2.3 1.28l7.21-4.23a1.5 1.5 0 0 0 0-2.56L6.3 4.31Z" />
+            </svg>
+            <svg id="pause-icon" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 hidden" viewBox="0 0 20 20" fill="currentColor">
+                <path d="M5.5 4.5A1.5 1.5 0 0 0 4 6v8a1.5 1.5 0 0 0 1.5 1.5h1A1.5 1.5 0 0 0 8 14V6a1.5 1.5 0 0 0-1.5-1.5h-1ZM12.5 4.5A1.5 1.5 0 0 0 11 6v8a1.5 1.5 0 0 0 1.5 1.5h1a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5h-1Z" />
+            </svg>
+        </button>
+        <div class="flex-grow max-w-xl">
+             <p id="audio-status-text" class="text-sm font-medium text-slate-700 truncate">Listen to the Analysis</p>
+            <div id="progress-bar-container" class="bg-slate-200 rounded-full h-1.5 w-full mt-1 cursor-pointer group">
+                <div id="progress-bar" class="bg-[#005F73] h-1.5 rounded-full" style="width: 0%;"></div>
+            </div>
+        </div>
+        <div id="time-display" class="text-sm text-slate-500 w-24 text-center flex-shrink-0">0:00 / 0:00</div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const brilliantBlues = {
+                darkTeal: '#005F73',
+                mediumTeal: '#0A9396',
+                lightTeal: '#94D2BD',
+                lightYellow: '#E9D8A6',
+                orange: '#EE9B00',
+                darkOrange: '#CA6702',
+                redOrange: '#BB3E03',
+                darkRed: '#AE2012',
+            };
+
+            const wrapLabels = (label, maxWidth) => {
+                if (typeof label !== 'string' || label.length <= maxWidth) {
+                    return label;
+                }
+                const words = label.split(' ');
+                let lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + ' ' + word).trim().length > maxWidth && currentLine.length > 0) {
+                        lines.push(currentLine);
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                });
+                if (currentLine) {
+                    lines.push(currentLine);
+                }
+                return lines;
+            };
+
+            const multiLineTooltipTitle = {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                  return label.join(' ');
+                                } else {
+                                  return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+            
+            new Chart(document.getElementById('gdpGrowthChart'), {
+                type: 'line',
+                data: {
+                    labels: ['Q2 \'24', 'Q3 \'24', 'Q4 \'24', 'Q1 \'25', 'Q2 \'25', 'Q3 \'25', 'Q4 \'25', 'Q1 \'26'],
+                    datasets: [{
+                        label: 'Quarterly GDP Growth (%)',
+                        data: [8.2, 7.6, 8.4, 7.0, 7.3, 7.5, 7.2, 7.8],
+                        borderColor: brilliantBlues.mediumTeal,
+                        backgroundColor: 'rgba(10, 147, 150, 0.1)',
+                        fill: true,
+                        tension: 0.4,
+                    }]
+                },
+                options: {
+                    ...multiLineTooltipTitle,
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            ticks: {
+                                callback: value => value + '%'
+                            }
+                        }
+                    }
+                }
+            });
+
+            const rawTradeLabels = ['Gems & Jewellery', 'Pharmaceuticals', 'Electronics & Machinery', 'Textiles & Apparel', 'Automotive Parts'];
+            const wrappedTradeLabels = rawTradeLabels.map(label => wrapLabels(label, 16));
+            new Chart(document.getElementById('tradeImpactChart'), {
+                type: 'bar',
+                data: {
+                    labels: wrappedTradeLabels,
+                    datasets: [{
+                        label: 'Annual Exports to US ($ Billion)',
+                        data: [22, 18, 15, 12, 9],
+                        backgroundColor: [
+                            brilliantBlues.darkTeal,
+                            brilliantBlues.mediumTeal,
+                            brilliantBlues.lightTeal,
+                            brilliantBlues.orange,
+                            brilliantBlues.darkOrange,
+                        ],
+                    }]
+                },
+                options: {
+                    ...multiLineTooltipTitle,
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        ...multiLineTooltipTitle.plugins,
+                        legend: { display: false }
+                    },
+                     scales: {
+                        x: {
+                            ticks: {
+                                callback: value => '$' + value + 'B'
+                            }
+                        }
+                    }
+                }
+            });
+
+            new Chart(document.getElementById('oilImportsChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['Russia', 'Iraq', 'Saudi Arabia', 'UAE', 'Others'],
+                    datasets: [{
+                        label: 'Crude Oil Imports by Source',
+                        data: [35, 22, 16, 8, 19],
+                        backgroundColor: [
+                             brilliantBlues.darkRed,
+                             brilliantBlues.darkTeal,
+                             brilliantBlues.mediumTeal,
+                             brilliantBlues.lightTeal,
+                             brilliantBlues.lightYellow,
+                        ],
+                        borderColor: '#ffffff',
+                        borderWidth: 2,
+                    }]
+                },
+                options: {
+                    ...multiLineTooltipTitle,
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        ...multiLineTooltipTitle.plugins,
+                        legend: { position: 'bottom' }
+                    }
+                }
+            });
+            
+            new Chart(document.getElementById('gdpCompositionChart'), {
+                type: 'pie',
+                data: {
+                    labels: ['Private Consumption', 'Investment', 'Government Spending', 'Net Exports'],
+                    datasets: [{
+                        data: [58, 29, 11, 2],
+                        backgroundColor: [brilliantBlues.darkTeal, brilliantBlues.lightTeal, brilliantBlues.orange, brilliantBlues.lightYellow]
+                    }]
+                },
+                options: {
+                    ...multiLineTooltipTitle,
+                    responsive: true,
+                    maintainAspectRatio: false,
+                     plugins: {
+                        ...multiLineTooltipTitle.plugins,
+                        legend: { display: false },
+                        title: { display: true, text: 'GDP Composition (FY2025)' }
+                    }
+                }
+            });
+            
+            new Chart(document.getElementById('exportsChart'), {
+                type: 'bar',
+                data: {
+                    labels: ['2022', '2023', '2024', '2025 (Est.)'],
+                    datasets: [
+                        {
+                            label: 'Goods Exports',
+                            data: [450, 447, 437, 455],
+                            backgroundColor: brilliantBlues.lightTeal,
+                        },
+                         {
+                            label: 'Services Exports',
+                            data: [325, 330, 340, 360],
+                            backgroundColor: brilliantBlues.darkTeal,
+                        }
+                    ]
+                },
+                options: {
+                    ...multiLineTooltipTitle,
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        ...multiLineTooltipTitle.plugins,
+                        title: { display: true, text: 'Exports Growth ($ Billion)' }
+                    },
+                    scales: {
+                        x: { stacked: false },
+                        y: { stacked: false }
+                    }
+                }
+            });
+
+            new Chart(document.getElementById('exportDestinationsChart'), {
+                type: 'bar',
+                data: {
+                    labels: ['USA', 'UAE', 'Netherlands', 'China', 'Bangladesh'],
+                    datasets: [{
+                        label: 'Top Export Destinations (% of Total)',
+                        data: [18, 7.5, 4.8, 3.5, 3.2],
+                        backgroundColor: brilliantBlues.mediumTeal
+                    }]
+                },
+                options: {
+                     ...multiLineTooltipTitle,
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                         ...multiLineTooltipTitle.plugins,
+                        legend: { display: false },
+                        title: { display: true, text: 'Export Diversification' }
+                    }
+                }
+            });
+
+            // Audio Player Logic
+            const audioPlayer = document.getElementById('report-audio');
+            const playPauseBtn = document.getElementById('play-pause-btn');
+            const playIcon = document.getElementById('play-icon');
+            const pauseIcon = document.getElementById('pause-icon');
+            const progressBarContainer = document.getElementById('progress-bar-container');
+            const progressBar = document.getElementById('progress-bar');
+            const timeDisplay = document.getElementById('time-display');
+            const statusText = document.getElementById('audio-status-text');
+            let hasAudioSource = false;
+
+            const formatTime = (seconds) => {
+                const minutes = Math.floor(seconds / 60);
+                const secs = Math.floor(seconds % 60);
+                return `${minutes}:${secs.toString().padStart(2, '0')}`;
+            };
+            
+            const setAudioSource = () => {
+                if (audioPlayer.getAttribute('src') && audioPlayer.getAttribute('src') !== "") {
+                    hasAudioSource = true;
+                } else {
+                    hasAudioSource = false;
+                    statusText.textContent = "No audio source found.";
+                }
+            };
+
+            playPauseBtn.addEventListener('click', () => {
+                if (!hasAudioSource) {
+                    console.warn("Audio playback failed. The 'src' attribute is not set.");
+                    statusText.classList.add('text-red-500');
+                    setTimeout(() => { statusText.classList.remove('text-red-500'); }, 2000);
+                    return;
+                }
+                
+                if (audioPlayer.paused) {
+                    audioPlayer.play();
+                } else {
+                    audioPlayer.pause();
+                }
+            });
+
+            audioPlayer.addEventListener('play', () => {
+                playIcon.classList.add('hidden');
+                pauseIcon.classList.remove('hidden');
+            });
+
+            audioPlayer.addEventListener('pause', () => {
+                playIcon.classList.remove('hidden');
+                pauseIcon.classList.add('hidden');
+            });
+            
+            audioPlayer.addEventListener('ended', () => {
+                playIcon.classList.remove('hidden');
+                pauseIcon.classList.add('hidden');
+                progressBar.style.width = '0%';
+                audioPlayer.currentTime = 0;
+            });
+
+            audioPlayer.addEventListener('loadedmetadata', () => {
+                timeDisplay.textContent = `${formatTime(0)} / ${formatTime(audioPlayer.duration)}`;
+            });
+
+            audioPlayer.addEventListener('timeupdate', () => {
+                const progressPercent = (audioPlayer.currentTime / audioPlayer.duration) * 100;
+                progressBar.style.width = `${progressPercent}%`;
+                timeDisplay.textContent = `${formatTime(audioPlayer.currentTime)} / ${formatTime(audioPlayer.duration)}`;
+            });
+
+            progressBarContainer.addEventListener('click', (e) => {
+                 if (!hasAudioSource) return;
+                const rect = progressBarContainer.getBoundingClientRect();
+                const clickX = e.clientX - rect.left;
+                const width = rect.width;
+                const duration = audioPlayer.duration;
+                audioPlayer.currentTime = (clickX / width) * duration;
+            });
+            
+            // Initial check for audio source
+            setAudioSource();
+        });
+    </script>
+</body>
+</html>
+
